@@ -6,6 +6,7 @@ import { injectSpeedInsights } from "@vercel/speed-insights";
 gsap.registerPlugin(ScrollTrigger);
 
 // Initialize Vercel Speed Insights
+
 injectSpeedInsights();
 
 const IMAGES = [
