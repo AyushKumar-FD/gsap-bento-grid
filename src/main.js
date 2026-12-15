@@ -2,6 +2,9 @@ import gsap from "gsap";
 import "./style.css";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
+import { SpeedInsights } from "@vercel/speed-insights/react"
+
+SpeedInsights();
 
 const IMAGES = [
   "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=85",
