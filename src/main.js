@@ -2,8 +2,10 @@ import gsap from "gsap";
 import "./style.css";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { injectSpeedInsights } from "@vercel/speed-insights";
+
 gsap.registerPlugin(ScrollTrigger);
 
+// Initialize Vercel Speed Insights
 
 injectSpeedInsights();
 
