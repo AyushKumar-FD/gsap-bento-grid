@@ -1,7 +1,12 @@
 import gsap from "gsap";
 import "./style.css";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { injectSpeedInsights } from "@vercel/speed-insights";
+
 gsap.registerPlugin(ScrollTrigger);
+
+// Initialize Vercel Speed Insights
+injectSpeedInsights();
 
 const IMAGES = [
   "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=85",
