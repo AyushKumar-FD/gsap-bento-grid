@@ -3,7 +3,7 @@ import "./style.css";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { injectSpeedInsights } from "@vercel/speed-insights";
 gsap.registerPlugin(ScrollTrigger);
-// import { SpeedInsights } from "@vercel/speed-insights/react"
+
 
 injectSpeedInsights();
 
